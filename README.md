@@ -1,4 +1,14 @@
-# TrustSignal
+# TrustSignal Public Review
+
+> Status: `secondary` `public-review`
+>
+> This repo is a sanitized public review package.
+>
+> The primary live public docs source is `v0-signal-new`.
+
+## Source of Truth
+
+Canonical repo roles and ownership are defined in [TrustSignal/docs/REPO_ROLES.md](https://github.com/TrustSignal-dev/TrustSignal/blob/master/docs/REPO_ROLES.md).
 
 TrustSignal is evidence integrity infrastructure for high-trust workflows.
 
